@@ -84,25 +84,25 @@ The dashboard is designed to help businesses understand:
 
 📊 Page 1 – Executive Overview
 
-Page1_Executive_Overview.png
+![Executive Overview](Page1_Executive_Overview.png)
 
 ---
 
 👥 Page 2 – Customer Demographics & Behavior
 
-(Page2_Customer_Demographics.png)
+![Customer Demographics & Behavior](Page2_Customer_Demographics.png)
 
 ---
 
 ⚠️ Page 3 – Customer Churn Drivers Analysis
 
-(Page3_Churn_Drivers.png)
+![Customer Churn Drivers Analysis](Page3_Churn_Drivers.png)
 
 ---
 
 💰 Page 4 – Revenue & Customer Value Analysis
 
-(Page4_Revenue_Value_Analysis.png)
+![Revenue & Customer Value Analysis](Page4_Revenue_Value_Analysis.png)
 
 ---
 
