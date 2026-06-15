@@ -84,7 +84,7 @@ The dashboard is designed to help businesses understand:
 
 📊 Page 1 – Executive Overview
 
-(Page1_Executive_Overview.png)
+Page1_Executive_Overview.png
 
 ---
 
